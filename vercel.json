@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "http://51.83.6.5:20238/$1"
+      "destination": "http://51.75.118.165:20196/$1"
     }
   ]
 }
